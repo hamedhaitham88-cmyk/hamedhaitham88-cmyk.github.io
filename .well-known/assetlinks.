@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.hamedhaitham88_cmyk.twa",
-        "sha256_cert_fingerprints": ["D4:ED:8C:74:DA:AE:E9:C6:AB:A3:84:85:B7:12:C9:E0:C0:59:92:B1:FA:E9:67:30:4C:26:E1:20:49:D7:B8:73"]
+        "sha256_cert_fingerprints": ["1B:91:4C:5C:F0:18:E3:DD:77:B8:BF:7E:54:19:42:0C:79:91:48:5D:B8:BA:D7:08:29:BA:AD:F2:70:BC:D7:35"]
       }
     }]
