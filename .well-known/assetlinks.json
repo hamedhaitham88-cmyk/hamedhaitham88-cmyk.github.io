@@ -1,15 +1,8 @@
-
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "dev.pages.sadakaapp.twa",
-      "sha256_cert_fingerprints": [
-        "07:33:50:78:3C:49:5A:80:6C:04:4A:A1:FB:D5:6D:6A:C5:B5:FA:6A:65:4A:81:58:6B:62:FA:8E:5F:D6:1D:87"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hamedhaitham88_cmyk.twa",
+        "sha256_cert_fingerprints": ["1B:91:4C:5C:F0:18:E3:DD:77:B8:BF:7E:54:19:42:0C:79:91:48:5D:B8:BA:D7:08:29:BA:AD:F2:70:BC:D7:35"]
+      }
+    }]
