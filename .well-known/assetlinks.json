@@ -1,8 +1,14 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.hamedhaitham88_cmyk.twa",
-        "sha256_cert_fingerprints": ["1B:91:4C:5C:F0:18:E3:DD:77:B8:BF:7E:54:19:42:0C:79:91:48:5D:B8:BA:D7:08:29:BA:AD:F2:70:BC:D7:35"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "PACKAGE_NAME",
+      "sha256_cert_fingerprints": [
+        "SHA256_FINGERPRINT"
+      ]
+    }
+  }
+]
